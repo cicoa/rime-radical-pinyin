@@ -21,6 +21,9 @@ gen: install
 2ms: gen
 	python3 script/convert_dict.py encoding_method='mspy' output_file_path='../radical_mspy.dict.yaml'
 
+2zrm: gen
+	python3 script/convert_dict.py encoding_method='zrmpy' output_file_path='../radical_zrmpy.dict.yaml'
+
 2py: gen
 	python3 script/convert_dict.py encoding_method='py' output_file_path='../radical.dict.yaml'
 

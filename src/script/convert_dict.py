@@ -6,6 +6,7 @@ import converting methods
 import os
 import sys
 from datetime import datetime
+from zrmpy import tozrm
 from flypy import tofly
 from mspy import toms
 
@@ -23,6 +24,8 @@ def process_encoding(
     """convert given codes to pinyin or double pinyin"""
     if method == 'flypy':
         return tofly("".join(codes))
+    elif method == 'zrmpy':
+        return tozrm("".join(codes))
     elif method == 'mspy':
         return toms("".join(codes))
     elif method == 'py':
